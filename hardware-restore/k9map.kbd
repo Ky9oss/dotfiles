@@ -22,11 +22,11 @@
 
 (deflayer qwerty
   esc  f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12        ssrq slck pause
-  grv  1    2    3    4    5    6    7    8    9    0    -    =    ralt  @fzn home pgup  nlck kp/  kp*  kp-
+  grv  1    2    3    4    5    6    7    8    9    0    -    =    bspc  @fzn home pgup  nlck kp/  kp*  kp-
   tab  q    w    e    r    t    y    u    i    o    p    [    ]    \     del  end  pgdn  kp7  kp8  kp9  kp+
   @etc a    s    d    f    g    h    j    k    l    ;    '    ret                        kp4  kp5  kp6
   lsft z    x    c    v    b    n    m    ,    .    /    bspc                 up         kp1  kp2  kp3  kprt
-  lctl lmet lalt           spc            rsft rmet cmp  @vim            left down rght  kp0  kp.
+  @etc lmet lalt           spc            rsft rmet cmp  @vim            left down rght  kp0  kp.
 )
 
 (deflayer fzone
@@ -35,7 +35,7 @@
   _    _    _    _    _    _    _    _    _    _    _    _    _    _     _    _    _     _    _    _    _
   _    _    _    _    _    _    _    _    _    _    _    _    _                          _    _    _
   _    _    _    _    _    _    _    _    _    _    _    _                    _          _    _    _    _
-  _    _    _              _              _    _    _    _               _    _    _     _    _   
+  _    _    ralt           _              _    _    _    _               _    _    _     _    _   
 )
 
 (defalias 
@@ -64,7 +64,7 @@
   _    _    @viw _    _    _    @viy _    @rvi @rvi @vip _    _    _     _    _    _     _    _    _    _
   @vcl @rvi _    _    _    @vtg left down up   rght _    _    _                          _    _    _
   @vsf _    _    @vtc _    @vib _    _    _    _    _    _                  _          _    _    _    _
-  _    _    _              _              _    _    _    @rvi            _    _    _     _    _   
+  @vcl _    _              _              _    _    _    @rvi            _    _    _     _    _   
 )
 
 (deflayer vimlike-shift
